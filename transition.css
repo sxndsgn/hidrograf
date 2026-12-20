@@ -1,0 +1,23 @@
+.page-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: grid;
+  grid-template-columns: repeat(16, 1fr);
+  grid-template-rows: repeat(10, 1fr);
+  pointer-events: none;
+}
+.page-transition i {
+  background: #1010f5;
+  opacity: 0;
+  transition: opacity 0.2s;
+  transition-delay: var(--d);
+}
+.page-transition.active i {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-transition {
+    display: none;
+  }
+}

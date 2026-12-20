@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HIDROGRAF / Variable font</title>
+    <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="transition.css"></head>
+  <body>
+    <div id="font-status" hidden role="alert">
+      No se ha podido cargar Hidrograf-VF.ttf. Coloca tu archivo original en
+      fonts/ y recarga la página.
+    </div>
+    <section class="hero blue" id="inicio">
+      <header>HIDROGRAF / VARIABLE FONT</header>
+      <div class="intro">
+        <h1>UNA HERRAMIENTA<br />QUE HACE VISIBLE<br />LA SEQUÍA</h1>
+        <p>APLICADA A LA VISUALIZACIÓN<br />DE DATOS HÍDRICOS EN ESPAÑA</p>
+        <nav>
+          <a class="button inverse" href="#concepto">VER PROYECTO</a
+          ><a class="button" href="observatorio.html"
+            >IR AL OBSERVATORIO</a
+          >
+        </nav>
+      </div>
+      <div class="decor" data-seed="1"></div>
+    </section>
+    <section id="concepto">
+      <header>
+        <a href="#inicio">HIDROGRAF / VARIABLE FONT</a
+        ><a href="observatorio.html">OBSERVATORIO HÍDRICO</a>
+      </header>
+      <div class="concept">
+        <article>
+          <h2>UNA TIPOGRAFÍA EN<br />CONSTANTE CAMBIO</h2>
+          <p>
+            HIDROGRAF es una tipografía modular variable que nace de la exploración
+            de nuevas formas de representar datos hídricos a través del diseño
+            tipográfico.
+          </p>
+        </article>
+        <div id="examples" class="examples"><span>A</span></div>
+      </div>
+      <div class="decor" data-seed="2"></div>
+    </section>
+    <section id="sistema">
+      <div class="modules" id="modules"></div>
+      <div class="decor" data-seed="3"></div>
+    </section>
+    <section id="probar">
+      <div class="tester">
+        <label for="edit">ESCRIBE PARA PROBAR</label>
+        <div class="editwrap">
+          <div id="edit" contenteditable="plaintext-only" role="textbox" aria-label="Texto de prueba" spellcheck="false">HIDROGRAF</div>
+        </div>
+        <div id="controls" class="controls"></div>
+      </div>
+      <div class="decor" data-seed="4"></div>
+    </section>
+    <section id="caracteres">
+      <div class="charset">
+        <div id="glyphs"></div>
+        <div class="specimen-buttons">
+          <button id="toggle" aria-pressed="false">A / a</button>
+          <button id="extremes" aria-pressed="false">100 → 0</button>
+        </div>
+      </div>
+      <div class="decor" data-seed="5"></div>
+    </section>
+    <footer class="blue">
+      <span>HIDROGRAF / 2026</span><a href="#inicio">VOLVER ARRIBA ↑</a>
+    </footer>
+    <script src="script.js"></script>
+  <script src="transition.js"></script></body>
+</html>

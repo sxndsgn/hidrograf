@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HIDROGRAF / Explorador</title>
+    <link rel="stylesheet" href="observatorio.css" />
+    <link rel="stylesheet" href="transition.css" />
+  </head>
+  <body>
+    <header>
+      <a href="observatorio.html">HIDROGRAF / OBSERVATORIO HÍDRICO</a>
+      <nav>
+        <a href="observatorio.html">DIVULGACIÓN</a
+        ><a href="index.html">ESPECIMEN</a>
+      </nav>
+    </header>
+    <main>
+      <section class="explorer">
+        <small>EXPLORADOR / 2026</small>
+        <div class="exploregrid">
+          <aside>
+            <h2 id="date">—</h2>
+            <p id="origin" role="status">Cargando registros…</p>
+            <div id="readings"></div>
+          </aside>
+          <div class="display">
+            <label for="word">ESCRIBE PARA VISUALIZAR</label>
+            <div
+              id="word"
+              class="vf"
+              contenteditable="plaintext-only"
+              role="textbox"
+              aria-label="Texto editable"
+              spellcheck="false"
+            > HIDROGRAF</div>
+          </div>
+        </div>
+        <div class="timeline">
+          <input
+            id="time"
+            type="range"
+            min="0"
+            max="35"
+            value="0"
+            aria-label="Fecha del registro"
+            disabled
+          />
+          <div class="ticks">
+            <span>ENE</span><span>FEB</span><span>MAR</span><span>ABR</span
+            ><span>MAY</span><span>JUN</span><span>JUL</span><span>AGO</span
+            ><span>SEP</span><span>OCT</span><span>NOV</span><span>DIC</span>
+          </div>
+          <div class="actions">
+            <button id="play" disabled>▶ REPRODUCIR</button
+            ><button id="prev" disabled>←</button
+            ><button id="next" disabled>→</button><span id="count"></span>
+          </div>
+        </div>
+        <details class="method">
+          <summary>FUENTES Y METODOLOGÍA</summary>
+          <p>
+            Precipitación y ETo en mm por decena;
+            humedad y embalses en porcentaje. 
+          </p>
+          <p>
+            Normalización gráfica: precipitación y ETo se dividen por el máximo
+            de su serie anual y se multiplican por 100. Humedad y embalses
+            conservan su porcentaje. Los ejes no tienen una dirección común de
+            severidad.
+          </p>
+          <a href="data/sequia_2026.json">VER JSON ↗</a>
+        </details>
+      </section>
+    </main>
+    <script src="data/sequia_2026.js"></script>
+    <script src="observatorio.js"></script>
+    <script src="transition.js"></script>
+  </body>
+</html>

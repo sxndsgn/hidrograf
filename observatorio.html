@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HIDROGRAF / Observatorio hídrico</title>
+    <link rel="stylesheet" href="observatorio.css" />
+    <link rel="stylesheet" href="transition.css" />
+  </head>
+  <body>
+    <header>
+      <a href="observatorio.html">HIDROGRAF / OBSERVATORIO HÍDRICO</a>
+      <nav>
+        <a href="explorador.html">EXPLORADOR</a
+        ><a href="index.html">ESPECIMEN</a>
+      </nav>
+    </header>
+    <main>
+      <section class="blue cover">
+        <div class="copy">
+          <small>01 / OBSERVATORIO HÍDRICO</small>
+          <h1>EL AGUA<br />TAMBIÉN<br />TIENE FORMA.</h1>
+          <p>
+            Una aproximación a la sequía a través de los datos y el diseño
+            tipográfico.
+          </p>
+          <a class="btn" href="explorador.html">EXPLORAR LOS DATOS</a
+          ><a class="down" href="#fenomeno">DESPLAZAR ↓</a>
+        </div>
+        <div class="hero-modules" aria-hidden="true"></div>
+        <div class="decor"></div>
+      </section>
+      <section id="fenomeno" class="split">
+        <div>
+          <small>02 / EL FENÓMENO</small>
+          <h2>¿QUÉ OCURRE CUANDO FALTA EL AGUA?</h2>
+          <p>
+            La sequía es un periodo prolongado de disponibilidad de agua
+            inferior a la habitual. No depende únicamente de cuánto llueve:
+            también intervienen la demanda atmosférica, el agua del suelo y las
+            reservas acumuladas.
+          </p>
+          <p>
+            Sus efectos varían según el territorio, la duración y las
+            necesidades de agua.
+          </p>
+        </div>
+        <div class="phenomenon">
+          <div class="water-grid" aria-hidden="true"></div>
+        </div>
+        <div class="decor"></div>
+      </section>
+      <section id="factores">
+        <small>03 / LOS FACTORES</small>
+        <h2>CUATRO FORMAS DE MEDIR EL AGUA.</h2>
+        <div id="factors" class="factors"></div>
+      </section>
+      <section class="blue" id="evolucion">
+        <small>04 / EVOLUCIÓN TEMPORAL</small>
+        <div id="months" class="months"></div>
+        <p class="note">
+          Último registro de cada mes.
+        </p>
+        <a class="btn" href="explorador.html">CONSULTAR LOS 36 REGISTROS</a>
+        <div class="decor"></div>
+      </section>
+      <section id="consecuencias">
+        <small>05 / CONSECUENCIAS</small>
+        <h2>MÁS ALLÁ DE LOS DATOS.</h2>
+        <div class="accord">
+          <details>
+            <summary>01 / AGRICULTURA</summary>
+            <p>
+              La escasez de agua puede reducir el rendimiento de los cultivos y
+              aumentar las necesidades de riego.
+            </p>
+          </details>
+          <details>
+            <summary>02 / ECOSISTEMAS</summary>
+            <p>
+              La reducción de caudales y humedad puede afectar a los hábitats y
+              a la vegetación.
+            </p>
+          </details>
+          <details>
+            <summary>03 / ABASTECIMIENTO</summary>
+            <p>
+              La disminución de reservas puede exigir medidas de ahorro y
+              gestión de la demanda.
+            </p>
+          </details>
+          <details>
+            <summary>04 / TERRITORIO</summary>
+            <p>
+              Los periodos secos pueden agravar la degradación del suelo y
+              favorecer condiciones de riesgo de incendio.
+            </p>
+          </details>
+        </div>
+        <a class="btn" href="explorador.html">IR AL EXPLORADOR</a>
+      </section>
+    </main>
+    <footer>
+      <span>HIDROGRAF / 2026</span
+      ><a href="index.html">ESPECIMEN TIPOGRÁFICO</a>
+    </footer>
+    <script src="data/sequia_2026.js"></script>
+    <script src="observatorio.js"></script>
+    <script src="transition.js"></script>
+  </body>
+</html>
